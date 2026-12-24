@@ -1,0 +1,6 @@
+_private/
+Part1_explained.pdf
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
+~$*
